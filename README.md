@@ -46,9 +46,31 @@ Both plans offer the same software features.
 - Centralized Business Management
 - Local Business Data Storage
 
-## Screenshots
+## Software Screenshots
 
-Coming Soon.
+### Dashboard
+![Dashboard](screenshots/Dashboard.jpeg)
+
+### POS / Sales
+![POS Sales](screenshots/POS%20Sales.jpeg)
+
+### Products Management
+![Products Management](screenshots/Products%20Management.jpeg)
+
+### Inventory Management
+![Inventory Management](screenshots/Inventory%20Management.jpeg)
+
+### Customers & Suppliers
+![Customers and Suppliers](screenshots/Customers%20%26%20Suppliers.jpeg)
+
+### Finance & Accounting
+![Finance and Accounting](screenshots/Finance%20%26%20Accounting.jpeg)
+
+### Reports & Analytics
+![Reports and Analytics](screenshots/Reports%20%26%20Analytics.jpeg)
+
+### Settings
+![Settings](screenshots/Settings.jpeg)
 
 ## Software Demo
 
