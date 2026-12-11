@@ -52,7 +52,7 @@ Both plans offer the same software features.
 ![Dashboard](Dashboard.jpeg)
 
 ### POS / Sales
-![POS Sales](POS-Sales.jpeg)
+![POS Sales](POS%20Sales.jpeg)
 
 ### Products Management
 ![Products Management](Products%20Management.jpeg)
