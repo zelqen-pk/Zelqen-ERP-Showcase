@@ -1,4 +1,7 @@
 # ZELQEN ERP & POS
+<p align="center">
+  <img src="banner.png" alt="ZELQEN ERP & POS" width="100%">
+</p>
 
 ### Building Software. Empowering Businesses.
 
