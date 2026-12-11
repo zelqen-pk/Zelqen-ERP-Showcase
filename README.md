@@ -49,28 +49,28 @@ Both plans offer the same software features.
 ## Software Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/Dashboard.jpeg)
+![Dashboard](Dashboard.jpeg)
 
 ### POS / Sales
-![POS Sales](screenshots/POS%20Sales.jpeg)
+![POS Sales](POS%20Sales.jpeg)
 
 ### Products Management
-![Products Management](screenshots/Products%20Management.jpeg)
+![Products Management](Products%20Management.jpeg)
 
 ### Inventory Management
-![Inventory Management](screenshots/Inventory%20Management.jpeg)
+![Inventory Management](Inventory%20Management.jpeg)
 
 ### Customers & Suppliers
-![Customers and Suppliers](screenshots/Customers%20%26%20Suppliers.jpeg)
+![Customers and Suppliers](Customers%20%26%20Suppliers.jpeg)
 
 ### Finance & Accounting
-![Finance and Accounting](screenshots/Finance%20%26%20Accounting.jpeg)
+![Finance and Accounting](Finance%20%26%20Accounting.jpeg)
 
 ### Reports & Analytics
-![Reports and Analytics](screenshots/Reports%20%26%20Analytics.jpeg)
+![Reports and Analytics](Reports%20%26%20Analytics.jpeg)
 
 ### Settings
-![Settings](screenshots/Settings.jpeg)
+![Settings](Settings.jpeg)
 
 ## Software Demo
 
